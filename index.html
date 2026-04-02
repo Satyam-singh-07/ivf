@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Pregsoon | IVF & Fertility Care</title>
+    <!-- Google Fonts: Clean Modern + Elegant Serif -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome 6 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #eac7d6;
+        font-family: "Inter", sans-serif;
+        color: #2e2e2e;
+        line-height: 1.5;
+        scroll-behavior: smooth;
+      }
+
+      .container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 40px;
+      }
+
+      /* Typography */
+      h1,
+      h2,
+      h3,
+      .logo,
+      .nav-links a,
+      .stat-number,
+      .testimonial-text {
+        font-family: "Playfair Display", serif;
+      }
+
+      h1 {
+        font-size: 3.8rem;
+        line-height: 1.2;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        color: #2e2e2e;
+      }
+
+      h2 {
+        font-size: 2.4rem;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        margin-bottom: 1rem;
+      }
+
+      h3 {
+        font-size: 1.3rem;
+        font-weight: 600;
+        font-family: "Inter", sans-serif;
+      }
+
+      .section-subhead {
+        font-size: 1.05rem;
+        color: #6b6b6b;
+        max-width: 600px;
+        margin: 0 auto 2.8rem auto;
+        font-weight: 400;
+      }
+
+      /* Buttons */
+      .btn-primary {
+        display: inline-block;
+        background-color: #8e3a8c;
+        color: white;
+        padding: 14px 36px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+        font-family: "Inter", sans-serif;
+        letter-spacing: 0.3px;
+        border: none;
+        cursor: pointer;
+      }
+
+      .btn-primary:hover {
+        background-color: #6f2c6c;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(111, 44, 108, 0.25);
+      }
+
+      .btn-outline {
+        background: transparent;
+        border: 1.5px solid #8e3a8c;
+        color: #8e3a8c;
+        padding: 12px 32px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.95rem;
+        transition: all 0.25s;
+        font-family: "Inter", sans-serif;
+      }
+
+      .btn-outline:hover {
+        background: #8e3a8c;
+        color: white;
+      }
+
+      .btn-light {
+        background: white;
+        color: #8e3a8c;
+        padding: 14px 38px;
+        border-radius: 50px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: 0.2s;
+        display: inline-block;
+      }
+
+      .btn-light:hover {
+        background: #f4d9e4;
+        transform: scale(1.02);
+      }
+
+      /* Navigation */
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 28px 0;
+        flex-wrap: wrap;
+      }
+
+      .logo {
+        font-size: 1.9rem;
+        font-weight: 600;
+        color: #2e2e2e;
+        letter-spacing: -0.5px;
+      }
+      .logo span {
+        color: #8e3a8c;
+        font-weight: 700;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 2.2rem;
+        align-items: center;
+      }
+      .nav-links a {
+        text-decoration: none;
+        font-weight: 500;
+        color: #2e2e2e;
+        font-size: 0.95rem;
+        transition: color 0.2s;
+        font-family: "Inter", sans-serif;
+      }
+      .nav-links a:hover {
+        color: #8e3a8c;
+      }
+
+      /* Hero Section */
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 3rem;
+        padding: 30px 0 60px;
+      }
+      .hero-content {
+        flex: 1.1;
+      }
+      .hero-badge {
+        background: rgba(142, 58, 140, 0.1);
+        display: inline-block;
+        padding: 6px 18px;
+        border-radius: 40px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: #8e3a8c;
+        margin-bottom: 1.5rem;
+        letter-spacing: 0.5px;
+      }
+      .hero-content p {
+        font-size: 1rem;
+        color: #6b6b6b;
+        margin: 1.5rem 0 2rem;
+        max-width: 520px;
+        line-height: 1.6;
+      }
+      .hero-buttons {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      .hero-visual {
+        flex: 0.9;
+        background: linear-gradient(145deg, #f4d9e4, #eac7d6);
+        border-radius: 42px;
+        padding: 36px 28px;
+        text-align: center;
+        backdrop-filter: blur(2px);
+      }
+      .hero-visual i {
+        font-size: 5.5rem;
+        color: #8e3a8c;
+        margin-bottom: 16px;
+      }
+      .hero-visual p {
+        font-size: 0.85rem;
+        color: #6b6b6b;
+      }
+
+      /* Stats Row */
+      .stats-row {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 2rem;
+        padding: 30px 0 40px;
+        border-bottom: 1px solid rgba(110, 44, 108, 0.12);
+        margin-bottom: 70px;
+      }
+      .stat-item {
+        text-align: left;
+      }
+      .stat-number {
+        font-size: 2.3rem;
+        font-weight: 500;
+        color: #8e3a8c;
+        font-family: "Playfair Display", serif;
+      }
+      .stat-label {
+        color: #6b6b6b;
+        font-size: 0.85rem;
+        margin-top: 6px;
+      }
+
+      /* Services Section */
+      .services {
+        margin: 60px 0;
+      }
+      .cards-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2rem;
+        justify-content: center;
+        margin-top: 40px;
+      }
+      .service-card {
+        background: white;
+        border-radius: 28px;
+        padding: 32px 28px;
+        flex: 1 1 240px;
+        transition: all 0.3s ease;
+        border: 1px solid rgba(142, 58, 140, 0.08);
+      }
+      .service-card:hover {
+        transform: translateY(-5px);
+        border-color: #eac7d6;
+        box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.08);
+      }
+      .service-icon {
+        font-size: 2.3rem;
+        color: #8e3a8c;
+        margin-bottom: 22px;
+      }
+      .service-card h4 {
+        font-size: 1.3rem;
+        margin-bottom: 12px;
+        font-weight: 500;
+        font-family: "Playfair Display", serif;
+      }
+      .service-card p {
+        color: #6b6b6b;
+        font-size: 0.9rem;
+        line-height: 1.5;
+      }
+
+      /* Why Pregsoon */
+      .why-section {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4rem;
+        margin: 80px 0;
+        align-items: center;
+      }
+      .why-content {
+        flex: 1;
+      }
+      .why-content h2 {
+        margin-bottom: 1.2rem;
+      }
+      .feature-list {
+        list-style: none;
+        margin-top: 1.5rem;
+      }
+      .feature-list li {
+        margin-bottom: 1.2rem;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .feature-list i {
+        color: #8e3a8c;
+        font-size: 1.2rem;
+        width: 28px;
+      }
+      .why-visual {
+        flex: 0.9;
+        background: #f4d9e4;
+        border-radius: 48px;
+        padding: 48px 32px;
+        text-align: center;
+      }
+      .why-visual i {
+        font-size: 6rem;
+        color: #8e3a8c;
+        opacity: 0.85;
+      }
+
+      /* Testimonial */
+      .testimonial {
+        background: white;
+        border-radius: 48px;
+        padding: 60px 56px;
+        margin: 70px 0;
+        text-align: center;
+      }
+      .quote-icon {
+        font-size: 2.2rem;
+        color: #eac7d6;
+        margin-bottom: 1rem;
+      }
+      .testimonial-text {
+        font-size: 1.5rem;
+        font-family: "Playfair Display", serif;
+        font-weight: 400;
+        max-width: 750px;
+        margin: 0 auto 24px;
+        color: #2e2e2e;
+        line-height: 1.45;
+      }
+      .testimonial-author {
+        font-weight: 600;
+        color: #8e3a8c;
+      }
+
+      /* CTA Banner */
+      .cta-banner {
+        background: #8e3a8c;
+        border-radius: 48px;
+        padding: 60px 48px;
+        text-align: center;
+        margin: 60px 0 50px;
+      }
+      .cta-banner h2 {
+        color: white;
+        margin-bottom: 16px;
+      }
+      .cta-banner p {
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 550px;
+        margin: 0 auto 32px;
+      }
+
+      /* Footer */
+      footer {
+        padding: 56px 0 32px;
+        border-top: 1px solid rgba(110, 44, 108, 0.12);
+        margin-top: 20px;
+      }
+      .footer-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 2.5rem;
+      }
+      .footer-col p,
+      .footer-col a {
+        color: #6b6b6b;
+        text-decoration: none;
+        font-size: 0.85rem;
+        line-height: 1.9;
+      }
+      .footer-col a:hover {
+        color: #8e3a8c;
+      }
+      .social-icons a {
+        font-size: 1.2rem;
+        margin-right: 18px;
+        color: #8e3a8c;
+      }
+      .copyright {
+        text-align: center;
+        margin-top: 48px;
+        font-size: 0.75rem;
+        color: #6b6b6b;
+      }
+
+      @media (max-width: 900px) {
+        .container {
+          padding: 0 28px;
+        }
+        h1 {
+          font-size: 2.5rem;
+        }
+        h2 {
+          font-size: 2rem;
+        }
+        .hero,
+        .why-section {
+          flex-direction: column;
+        }
+        .nav-links {
+          gap: 1.2rem;
+        }
+        .testimonial {
+          padding: 48px 28px;
+        }
+        .testimonial-text {
+          font-size: 1.2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Navigation -->
+      <nav>
+        <div class="logo">preg<span>soon</span></div>
+        <div class="nav-links">
+          <a href="#">Home</a>
+          <a href="#">Services</a>
+          <a href="#">Success</a>
+          <a href="#">Resources</a>
+          <a href="#" class="btn-outline" style="padding: 8px 22px"
+            >Get in touch</a
+          >
+        </div>
+      </nav>
+
+      <!-- Hero Section -->
+      <div class="hero">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-heart" style="margin-right: 6px"></i> Your journey,
+            our priority
+          </div>
+          <h1>
+            Hope begins here.<br />Parenthood
+            <span style="color: #8e3a8c">soon</span>.
+          </h1>
+          <p>
+            Advanced IVF care with a personal touch. From your first
+            consultation to the moment you hold your baby — we're with you,
+            every step.
+          </p>
+          <div class="hero-buttons">
+            <a href="#" class="btn-primary"
+              >Start your journey
+              <i class="fas fa-arrow-right" style="margin-left: 8px"></i
+            ></a>
+            <a href="#" class="btn-outline">Watch stories</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <i class="fas fa-hand-holding-heart"></i>
+          <p>✨ 2,300+ miracles & counting</p>
+          <div style="margin-top: 12px; font-size: 0.7rem">
+            Personalized protocols · Highest success rates
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="stats-row">
+        <div class="stat-item">
+          <div class="stat-number">92%</div>
+          <div class="stat-label">Patient satisfaction rate</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">2,500+</div>
+          <div class="stat-label">Healthy pregnancies</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">18+</div>
+          <div class="stat-label">Years of excellence</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">⭐ 4.9</div>
+          <div class="stat-label">Trusted by families</div>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="services">
+        <div style="text-align: center">
+          <h2>Comprehensive fertility care</h2>
+          <p class="section-subhead">
+            Cutting-edge technology combined with compassionate support —
+            because your story matters.
+          </p>
+        </div>
+        <div class="cards-grid">
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-microscope"></i></div>
+            <h4>IVF & ICSI</h4>
+            <p>
+              Customized ovarian stimulation, advanced embryo culture, and high
+              implantation success.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-dna"></i></div>
+            <h4>Genetic Testing</h4>
+            <p>PGT-A & PGT-M for healthier embryos and increased confidence.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-snowflake"></i></div>
+            <h4>Egg Freezing</h4>
+            <p>
+              Preserve your fertility with state-of-the-art vitrification
+              technology.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-seedling"></i></div>
+            <h4>Holistic Support</h4>
+            <p>
+              Nutrition, acupuncture, counseling — nurturing your mind and body.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why Pregsoon Section -->
+      <div class="why-section">
+        <div class="why-content">
+          <h2>
+            Why families choose <span style="color: #8e3a8c">Pregsoon</span>
+          </h2>
+          <p style="color: #6b6b6b; margin-bottom: 0.5rem">
+            We combine scientific excellence with genuine empathy. Every
+            protocol is tailored to your unique biology and dreams.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <i class="fas fa-check-circle"></i>
+              <strong>Dedicated patient navigator</strong> – One point of
+              contact, always
+            </li>
+            <li>
+              <i class="fas fa-chart-line"></i>
+              <strong>Transparent pricing</strong> – No hidden costs, flexible
+              payment plans
+            </li>
+            <li>
+              <i class="fas fa-flask"></i>
+              <strong>On-site embryology lab</strong> – 24/7 monitoring,
+              time-lapse imaging
+            </li>
+            <li>
+              <i class="fas fa-hand-holding-heart"></i>
+              <strong>Emotional wellness program</strong> – Free counseling &
+              support groups
+            </li>
+          </ul>
+          <a href="#" class="btn-primary" style="margin-top: 24px"
+            >Meet our specialists</a
+          >
+        </div>
+        <div class="why-visual">
+          <i class="fas fa-leaf"></i>
+          <p style="margin-top: 20px; font-weight: 500">
+            “Science + compassion = family”
+          </p>
+          <i
+            class="fas fa-heart"
+            style="font-size: 2rem; margin-top: 10px; color: #6f2c6c"
+          ></i>
+        </div>
+      </div>
+
+      <!-- Testimonial -->
+      <div class="testimonial">
+        <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+        <div class="testimonial-text">
+          “After years of uncertainty, Pregsoon gave us more than medical
+          expertise — they gave us hope. Today, our twins are healthy, happy,
+          and we are forever grateful.”
+        </div>
+        <div class="testimonial-author">— Priya & Sameer K.</div>
+        <div style="font-size: 0.8rem; color: #6b6b6b; margin-top: 6px">
+          Parents since 2024
+        </div>
+      </div>
+
+      <!-- CTA Banner -->
+      <div class="cta-banner">
+        <h2>Your family story starts today</h2>
+        <p>
+          Book a free, no-pressure consultation. Let's talk about your goals and
+          how we can help.
+        </p>
+        <a href="#" class="btn-light"
+          >Schedule a call
+          <i class="fas fa-calendar-alt" style="margin-left: 8px"></i
+        ></a>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="logo" style="margin-bottom: 12px; font-size: 1.6rem">
+              preg<span>soon</span>
+            </div>
+            <p style="max-width: 240px">
+              Empowering families with advanced fertility care and endless
+              compassion.
+            </p>
+            <div class="social-icons" style="margin-top: 18px">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4 style="margin-bottom: 16px; font-size: 1rem">Explore</h4>
+            <p><a href="#">IVF process</a></p>
+            <p><a href="#">Success rates</a></p>
+            <p><a href="#">Financial options</a></p>
+            <p><a href="#">FAQ</a></p>
+          </div>
+          <div class="footer-col">
+            <h4 style="margin-bottom: 16px; font-size: 1rem">Locations</h4>
+            <p><i class="fas fa-map-marker-alt"></i> Mumbai, India</p>
+            <p><i class="fas fa-map-marker-alt"></i> Bangalore, India</p>
+            <p><i class="fas fa-video"></i> Virtual consults worldwide</p>
+          </div>
+          <div class="footer-col">
+            <h4 style="margin-bottom: 16px; font-size: 1rem">Contact</h4>
+            <p><i class="fas fa-phone-alt"></i> +91 98765 43210</p>
+            <p><i class="fas fa-envelope"></i> hello@pregsoon.com</p>
+            <p><i class="fas fa-clock"></i> Mon-Sat: 9am – 7pm</p>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>© 2025 Pregsoon — Where dreams take root. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
